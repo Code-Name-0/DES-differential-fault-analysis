@@ -260,8 +260,6 @@ class Operations:
 
         return actual_ciphertext == expected_ciphertext, actual_ciphertext.hex(" ").upper(), key.hex(" ").upper()
 
-
-
 class Data:
 
     def __init__(self, path):
@@ -336,7 +334,6 @@ class DFA:
     def int_to_bits6(self, x):
         
         return [int(b) for b in f"{x:06b}"]
-
 
     def SBox_attack(self, index: int, E_L16: list, E_L16i: list, P_1_Delta: list):
 
@@ -423,7 +420,6 @@ class DFA:
         """
         return candidates
     
-
     def get_k16(self):
         
         candidates = [None] * len(self.data.faulty)
@@ -525,6 +521,3 @@ class DFA:
         self.key = self.get_key()
 
         print(f"attack completed, recovered keys:\nK16 : {self.k16_hex}\nKey : {self.key}")
-
-
-
